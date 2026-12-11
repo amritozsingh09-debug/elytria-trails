@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "elytria",
+  "version": "${version}",
+  "name": "Elytria Trails",
+  "description": "Smooth, flowing 3D ribbon trails behind you while flying with an elytra.",
+  "authors": [
+    "MrKALSI"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.mrkalsi.elytria.ElytriaClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    {
+      "config": "elytria.mixins.json",
+      "environment": "client"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.mrkalsi.elytria.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["GameRendererMixin", "LevelRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
